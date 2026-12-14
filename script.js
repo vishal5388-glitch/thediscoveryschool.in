@@ -25,7 +25,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const parentName = form.parentName.value.trim();
       const studentGrade = form.studentGrade.value;
       const campusBranch = form.campusBranch.value;
-      statusEl.textContent = `Thank you, ${parentName}. Your admission enquiry for ${studentGrade} (${campusBranch}) has been recorded. Please visit the campus office during working hours (8:30 AM – 2:00 PM) to complete registration.`;
+      statusEl.textContent = `Thank you, ${parentName}. Your admission enquiry for ${studentGrade} (${campusBranch}) has been recorded. Please visit the campus during school hours (8:30 AM – 1:00 PM) to complete registration.`;
       statusEl.classList.add('visible');
       form.reset();
     });
